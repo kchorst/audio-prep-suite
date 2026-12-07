@@ -299,4 +299,4 @@ For YouTube project prep:
 
 ## 14. License
 
-MIT
+Project source is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE.md).
